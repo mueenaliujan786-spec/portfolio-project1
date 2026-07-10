@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mueen Ali | Full-Stack Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Mueen Ali — BSCS student specializing in full-stack development, cybersecurity, and AI.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#hero" class="logo">MA<span class="logo-dot">.</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section id="hero" class="hero">
+      <div class="hero-inner">
+        <p class="terminal-line" aria-hidden="true">
+          <span class="prompt">$</span> <span id="typedText"></span><span class="cursor">&#9608;</span>
+        </p>
+        <h1 class="sr-only-fallback">Hi, I'm <span class="accent">Mueen Ali</span></h1>
+        <p class="hero-subtitle">BSCS Student &mdash; Full-Stack Development, Cybersecurity &amp; AI</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="section-inner">
+        <p class="eyebrow">01 &mdash; About</p>
+        <h2>A little about me</h2>
+        <p class="about-text">
+          I'm a BSCS student at MAJU, Karachi, focused on cybersecurity and full-stack
+          development. I build end-to-end systems &mdash; from responsive frontends to
+          AI agents &mdash; with recent work spanning stock market prediction models and
+          a cancer detection system using deep learning. 
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" class="skills">
+      <div class="section-inner">
+        <p class="eyebrow">02 &mdash; Skills</p>
+        <h2>What I work with</h2>
+
+        <div class="skill-group">
+          <h3>Frontend</h3>
+          <ul class="chip-list">
+            <li class="chip">HTML5</li>
+            <li class="chip">CSS3 / Grid / Flexbox</li>
+            <li class="chip">JavaScript</li>
+            <li class="chip">React Native</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3>Backend &amp; Data</h3>
+          <ul class="chip-list">
+            <li class="chip">Python</li>
+            <li class="chip">SQL / DBMS</li>
+            <li class="chip">Machine Learning</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3>Security</h3>
+          <ul class="chip-list">
+            <li class="chip">Cryptography</li>
+            <li class="chip">Network Security</li>
+            <li class="chip">Secure Coding</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <div class="section-inner">
+        <p class="eyebrow">03 &mdash; Projects</p>
+        <h2>Selected work</h2>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-thumb" role="img" aria-label="AI Agent project preview"></div>
+            <h3>AI Agent System</h3>
+            <p>An autonomous AI agent that reasons through multi-step tasks and takes actions using tool calls, built with a focus on reliable decision-making.</p>
+            <ul class="tech-list">
+              <li>Python</li><li>LLMs</li><li>Tool Use</li>
+            </ul>
+            <a href="https://github.com/mueenaliujan786-spec" target="_blank" rel="noopener" class="project-link">View on GitHub &rarr;</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb" role="img" aria-label="PSX AI Stock Predictor preview"></div>
+            <h3>PSX AI Stock Predictor</h3>
+            <p>A stock price prediction dashboard for the Pakistan Stock Exchange, using regression models on historical market data with a live Streamlit interface.</p>
+            <ul class="tech-list">
+              <li>Python</li><li>Streamlit</li><li>ML</li>
+            </ul>
+            <a href="https://github.com/mueenaliujan786-spec/PSX-AI-Stock-Predictor" target="_blank" rel="noopener" class="project-link">View on GitHub &rarr;</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb" role="img" aria-label="Cancer Detection System preview"></div>
+            <h3>Cancer Detection System</h3>
+            <p>A deep learning system that classifies skin lesion images to flag potential malignancy, built with transfer learning and explainability via Grad-CAM.</p>
+            <ul class="tech-list">
+              <li>Python</li><li>ResNet50</li><li>Deep Learning</li>
+            </ul>
+            <a href="https://github.com/mueenaliujan786-spec" target="_blank" rel="noopener" class="project-link">View on GitHub &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="section-inner">
+        <p class="eyebrow">04 &mdash; Contact</p>
+        <h2>Let's work together</h2>
+        <p class="contact-intro">Have an opportunity or a question? Send a message below.</p>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="nameField">Name</label>
+            <input type="text" id="nameField" name="name" autocomplete="name" required>
+            <span class="error-message" id="nameError" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="emailField">Email</label>
+            <input type="email" id="emailField" name="email" autocomplete="email" required>
+            <span class="error-message" id="emailError" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="messageField">Message</label>
+            <textarea id="messageField" name="message" rows="5" required></textarea>
+            <span class="error-message" id="messageError" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-inner footer-inner">
+      <p>&copy; <span id="year"></span> Mueen Ali. Built with HTML, CSS &amp; JavaScript.</p>
+      <ul class="footer-links">
+        <li><a href="mailto:mueenaliujan786@gmail.com">Email</a></li>
+        <li><a href="https://github.com/mueenaliujan786-spec" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
